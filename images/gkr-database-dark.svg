@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 136" width="800" height="136" role="img" aria-labelledby="gkr-database-dark-title gkr-database-dark-desc">
   <title id="gkr-database-dark-title">How project content reaches the GKR website</title>
-  <desc id="gkr-database-dark-desc">You save files to fixed folders on the GKR Server, which feeds specific folders into the GKR database. You create and manage entries in the database directly. The database generates the public website.</desc>
+  <desc id="gkr-database-dark-desc">You save files to fixed folders on the GKR Server, which feeds specific folders into the GKR Database. You create and manage entries in the database directly. The database generates the public website.</desc>
   <defs>
     <style>
       text { font-family: Helvetica, Arial, sans-serif; text-anchor: middle; }
@@ -36,8 +36,8 @@
   <text class="name" x="292" y="44">GKR Server</text>
   <text class="sub" x="292" y="64">fixed project folders</text>
   <rect class="node focal" x="444" y="16" width="128" height="64" rx="4"/>
-  <text class="name focal" x="508" y="44">GKR database</text>
-  <text class="sub focal" x="508" y="64">all project content</text>
+  <text class="name focal" x="508" y="44">GKR Database</text>
+  <text class="sub focal" x="508" y="64">selected images, texts</text>
   <rect class="node" x="660" y="16" width="128" height="64" rx="4"/>
   <text class="name" x="724" y="52">Public website</text>
 </svg>
