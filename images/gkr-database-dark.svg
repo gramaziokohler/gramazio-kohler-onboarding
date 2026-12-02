@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 136" width="800" height="136" role="img" aria-labelledby="gkr-database-dark-title gkr-database-dark-desc">
+  <title id="gkr-database-dark-title">How project content reaches the GKR website</title>
+  <desc id="gkr-database-dark-desc">You save files to fixed folders on the GKR Server, which feeds specific folders into the GKR database. You create and manage entries in the database directly. The database generates the public website.</desc>
+  <defs>
+    <style>
+      text { font-family: Helvetica, Arial, sans-serif; text-anchor: middle; }
+      .paper, .mask { fill: #0d1117; }
+      .node { fill: #0d1117; stroke: #999999; stroke-width: 1; }
+      .node.focal { fill: #f3f3f3; stroke: #f3f3f3; }
+      .name { fill: #f3f3f3; font-size: 16px; font-weight: 700; }
+      .name.focal { fill: #000000; }
+      .sub { fill: #b3b3b3; font-size: 12px; }
+      .sub.focal { fill: #333333; }
+      .label { fill: #b3b3b3; font-size: 12px; }
+      .arrow { fill: none; stroke: #b3b3b3; stroke-width: 1.2; }
+      .head { fill: #b3b3b3; }
+    </style>
+    <marker id="gkr-database-dark-arrow" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto"><polygon class="head" points="0 0, 8 3, 0 6"/></marker>
+  </defs>
+  <rect class="paper" width="800" height="136"/>
+  <path class="arrow" d="M 140,48 H 228" marker-end="url(#gkr-database-dark-arrow)"/>
+  <path class="arrow" d="M 356,48 H 444" marker-end="url(#gkr-database-dark-arrow)"/>
+  <path class="arrow" d="M 572,48 H 660" marker-end="url(#gkr-database-dark-arrow)"/>
+  <path class="arrow" d="M 76,80 V 112 Q 76,120 84,120 H 500 Q 508,120 508,112 V 80" marker-end="url(#gkr-database-dark-arrow)"/>
+  <rect class="mask" x="152" y="24" width="64" height="16"/>
+  <text class="label" x="184" y="36">save files</text>
+  <rect class="mask" x="360" y="24" width="80" height="16"/>
+  <text class="label" x="400" y="36">syncs folders</text>
+  <rect class="mask" x="584" y="24" width="64" height="16"/>
+  <text class="label" x="616" y="36">generates</text>
+  <rect class="mask" x="212" y="96" width="160" height="16"/>
+  <text class="label" x="292" y="108">create and manage entries</text>
+  <rect class="node" x="12" y="16" width="128" height="64" rx="4"/>
+  <text class="name" x="76" y="52">You</text>
+  <rect class="node" x="228" y="16" width="128" height="64" rx="4"/>
+  <text class="name" x="292" y="44">GKR Server</text>
+  <text class="sub" x="292" y="64">fixed project folders</text>
+  <rect class="node focal" x="444" y="16" width="128" height="64" rx="4"/>
+  <text class="name focal" x="508" y="44">GKR database</text>
+  <text class="sub focal" x="508" y="64">all project content</text>
+  <rect class="node" x="660" y="16" width="128" height="64" rx="4"/>
+  <text class="name" x="724" y="52">Public website</text>
+</svg>
