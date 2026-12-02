@@ -72,7 +72,7 @@ We recommend Outlook because it keeps you aligned with the rest of the team. You
 
 ### 3.3 Network drives (GKR Server)
 
-The GKR Server stores the group's projects, documentation, images, videos and templates. The group website also draws on its project folders, so their structure is fixed (see [The GKR database](#5-the-gkr-database)).
+The GKR Server stores the group's projects, documentation, images, videos and templates. The group website also draws on its project folders, so their structure is fixed (see [The GKR Database](#5-the-gkr-database)).
 
 Once you're connected to eduroam, you can reach the server at:
 
@@ -159,15 +159,15 @@ Matthias Helmreich handles non-ETH software licenses (Rhino, Autodesk, etc.). As
 - [Zotero](https://www.zotero.org/) is a reference manager.
 - [ORCiD](https://orcid.org/) gives you a persistent researcher identifier. It is worth registering if you'll publish.
 
-## 5. The GKR database
+## 5. The GKR Database
 
-The GKR database holds each project's descriptions, images, publications, events and contacts. The [public website](https://gramaziokohler.arch.ethz.ch/) is generated from it.
+The GKR Database holds each project's descriptions, images, publications, events and contacts. The [public website](https://gramaziokohler.arch.ethz.ch/) is generated from it.
 
 You save project files to your project's folder on the [GKR Server](#33-network-drives-gkr-server), and specific folders are synced into the database. You create and manage the project's text, captions and image details directly in the database.
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./images/gkr-database-dark.svg" />
-  <img src="./images/gkr-database-light.svg" alt="You save files to the GKR Server, which feeds specific folders into the GKR database. You also create and manage entries in the database directly. The database generates the public website." width="800" />
+  <img src="./images/gkr-database-light.svg" alt="You save files to the GKR Server, which feeds specific folders into the GKR Database. You also create and manage entries in the database directly. The database generates the public website." width="800" />
 </picture>
 
 > [!WARNING]
@@ -199,7 +199,7 @@ To get images onto the website, put your final selection in `00_Preselection`. A
 To get started:
 
 1. Set up your project folder(s) on the GKR Server, following the template.
-2. Book a GKR database intro meeting with Alessandra Gabaglio (gabaglio@arch.ethz.ch).
+2. Book a GKR Database intro meeting with Alessandra Gabaglio (gabaglio@arch.ethz.ch).
 
 Use the shared project drive on Google Drive only for collaborative working documents, such as budgets and texts. Final files stay on the server. Never put the `01_Dokumentation` folder on Google Drive, because the sync depends on it.
 
@@ -325,7 +325,7 @@ _Photo: Michael Lyrenmann_
 
 ### Absences
 
-Record holidays, sick leave and other absences in **both** ETHIS and the GKR database (under ADMIN > FERIEN). Also inform your responsible postdoc and your project team.
+Record holidays, sick leave and other absences in **both** ETHIS and the GKR Database (under ADMIN > FERIEN). Also inform your responsible postdoc and your project team.
 
 The office manual only requires recording absences, not daily presence. Some contracts require recording presence as well, so check with Tanja.
 
@@ -385,7 +385,7 @@ From August to December, food trucks come to campus Monday to Friday from 11:00.
 - [ ] Request a Microsoft 365 license
 - [ ] Request a Rhino license
 - [ ] Set up your project folders on the GKR Server and the Google Drive shared drive
-- [ ] Book the GKR database intro with Alessandra Gabaglio
+- [ ] Book the GKR Database intro with Alessandra Gabaglio
 
 **Coding** (section [6](#6-coding))
 
@@ -401,7 +401,7 @@ From August to December, food trucks come to campus Monday to Friday from 11:00.
 - [ ] Set your password for after-hours access to HIB
 - [ ] Get RFL access and security training
 - [ ] Get IDL access and training
-- [ ] Record absences in ETHIS **and** the GKR database (ADMIN > FERIEN)
+- [ ] Record absences in ETHIS **and** the GKR Database (ADMIN > FERIEN)
 - [ ] Request the Halbtax (Tanja)
 - [ ] Get added to the ETH groups (ACLs)
 - [ ] Read the office manual
