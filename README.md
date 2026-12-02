@@ -1,5 +1,9 @@
 # Gramazio Kohler Research: Onboarding
 
+<img src="./images/hib-at-night.jpg" alt="The HIB building at night, lit from inside" width="800" />
+
+_The HIB building. Photo: Daniel Erne_
+
 This guide helps new members of Gramazio Kohler Research (GKR) at ETH Zurich get set up. It covers accounts, tools and people, including the things the official docs miss.
 
 The [quick checklist](#quick-checklist) lists what you need to do and links to the details. For contacts, see [Who is who](#who-is-who).
@@ -18,6 +22,11 @@ Before you begin, ETH should have provided:
 Both email addresses point to the same mailbox.
 
 For Wi-Fi and VPN, you log in with a username that depends on your role and your **network password** (see [Wi-Fi](#31-wi-fi)). For every other ETH service, you use `<username>@ethz.ch` and your **global password**.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./images/passwords-dark.svg" />
+  <img src="./images/passwords-light.svg" alt="The network password is only for Wi-Fi and VPN, with a username that depends on your role. The global password is for every other ETH service, with username@ethz.ch." width="800" />
+</picture>
 
 ## 1. First day
 
@@ -102,6 +111,9 @@ Printing is free for ETH staff.
 
 1. Go to the staff print website, <https://webprint-staff.ethz.ch/user>.
 2. Log in with your ETH username and your email password (the global password). The login page calls it "ETH Passwort für E-Mail (Active Directory)".
+
+   <img src="./images/print-login.png" alt="Login page titled Welcome at ETH Print Service for employees" width="350" />
+
 3. Upload the documents you want to print.
 4. Go to a printer and scan your ETH card.
 5. Release your print.
@@ -153,16 +165,36 @@ The GKR database holds each project's descriptions, images, publications, events
 
 You save project files to your project's folder on the [GKR Server](#33-network-drives-gkr-server), and specific folders are synced into the database. You create and manage the project's text, captions and image details directly in the database.
 
-```mermaid
-flowchart LR
-    You(["You"]) -->|"save files to<br/>fixed folders"| Server["GKR Server<br/>(project folders)"]
-    You -->|"create and<br/>manage entries"| DB[("GKR database")]
-    Server -->|"feeds<br/>specific folders"| DB[("GKR database")]
-    DB -->|"generates"| Web(["Public website"])
-```
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./images/gkr-database-dark.svg" />
+  <img src="./images/gkr-database-light.svg" alt="You save files to the GKR Server, which feeds specific folders into the GKR database. You also create and manage entries in the database directly. The database generates the public website." width="800" />
+</picture>
 
 > [!WARNING]
 > Every project folder follows a fixed template. Follow its structure and naming conventions exactly. Renaming or adding folders breaks the sync.
+
+The template for research projects is at `01_Projekte\_Templates\XXX_Research` on the GKR Server:
+
+```
+XXX_Research
+├── 01_Dokumentation        final documentation
+│   ├── 00_Preselection     put images for the website here
+│   ├── 01_Bilder           syncs with the website, do not add images
+│   ├── 02_Videos
+│   ├── 03_Plans
+│   ├── 04_Diagrams
+│   ├── 05_Texts
+│   ├── 06_Booklets
+│   └── 07_PowerPoint
+├── 02_Image_Material       raw and work-in-progress images and videos
+├── 03_Design
+├── 04_Tools
+├── 05_Production
+├── 06_Research
+└── 07_Administration
+```
+
+To get images onto the website, put your final selection in `00_Preselection`. Alessandra Gabaglio has to approve it. Do not put images in `01_Bilder` yourself, because that folder syncs directly with the website. The `ReadThis.txt` file in the template has the full rules, including how to name files.
 
 To get started:
 
@@ -237,7 +269,11 @@ Rhino 8 comes with its own Python (CPython 3.9), separate from the environment y
    scene.draw()
    ```
 
-A box appears in the viewport. For details, see [COMPAS in Rhino 8](https://compas.dev/compas/latest/userguide/cad.rhino8.html).
+A box appears in the viewport:
+
+<img src="./images/rhino-compas-box.png" alt="The script in ScriptEditor next to the resulting box in the Perspective viewport" width="800" />
+
+For details, see [COMPAS in Rhino 8](https://compas.dev/compas/latest/userguide/cad.rhino8.html).
 
 Packages with Grasshopper components, including `compas_timber`, can also be installed without code through Rhino's `PackageManager` (Yak). The published version can lag behind GitHub.
 
@@ -271,11 +307,19 @@ For after-hours building access you need your card and a password, which you [se
 
 You get access only after an in-person instruction by the RFL staff. Arrange it through Matthias Helmreich, the first contact for anything RFL-related.
 
+<img src="./images/rfl.jpg" alt="The RFL hall with robots hanging from the ceiling gantries" width="600" />
+
+_Photo: Gramazio Kohler Research_
+
 The RFL concrete lab has its own instruction, given by the concrete lab leader, Jonathan Leu.
 
 ### IDL (Immersive Design Lab)
 
 Request access and training from Fabio Scotto.
+
+<img src="./images/idl.jpg" alt="The IDL room with white columns standing in a ring" width="600" />
+
+_Photo: Michael Lyrenmann_
 
 ## 9. Admin and perks
 
@@ -301,6 +345,10 @@ Access to shared resources depends on your ETH group memberships. Ask your super
 ## 11. Food and coffee
 
 Hours and menus change each semester. Check the [live page](https://ethz.ch/en/campus/getting-to-know/cafes-restaurants-shops/gastronomy/restaurants-and-cafeterias/hoenggerberg.html).
+
+<img src="./images/hoenggerberg-food-map.png" alt="Map of the Hönggerberg campus with building codes and cutlery icons at the food places" width="700" />
+
+_Map: Campus Services 2025-07, © ETH Zürich, © swisstopo (JA100120/JD100042)_
 
 | Place | What to expect |
 | --- | --- |
